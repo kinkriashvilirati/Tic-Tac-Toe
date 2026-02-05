@@ -1,0 +1,6 @@
+<div class="board">
+  @for (cell of board(); track $index) {
+    <app-cell (click)="onClick($index)" [cell]="cell"></app-cell>
+  }
+  <div class="scoreboard">X: {{ points().x }} O: {{ points().o }}</div>
+</div>
